@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0287-find-the-duplicate-number) |
+| [0485-max-consecutive-ones](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0704-binary-search) |
 | [0953-verifying-an-alien-dictionary](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0953-verifying-an-alien-dictionary) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
