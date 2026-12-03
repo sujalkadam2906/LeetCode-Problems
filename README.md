@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0953-verifying-an-alien-dictionary) |
 | [0977-squares-of-a-sorted-array](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1929-concatenation-of-array](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -133,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/sujalkadam2906/LeetCode-Problems/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
