@@ -1,27 +1,17 @@
-import java.util.HashMap;
-
 class Solution {
     public int[] twoSum(int[] nums, int target) {
+        HashMap<Integer,Integer> map = new HashMap<>();
 
-        // Store number and its index
-        HashMap<Integer, Integer> map = new HashMap<>();
+        for (int i = 0; i < nums.length; i++){
+            int curr = nums[i];
+            int need = target - curr;
 
-        for (int i = 0; i < nums.length; i++) {
-
-            // Find the number needed to complete the target
-            int complement = target - nums[i];
-
-            // Check if complement already exists
-            if (map.containsKey(complement)) {
-
-                // Return both indices
-                return new int[] { map.get(complement), i };
+            if (map.containsKey(need)){
+                return new int [] {map.get(need),i};
+            
             }
-
-            // Store current number and its index
-            map.put(nums[i], i);
+            map.put(curr,i);
         }
-
-        return new int[] {};
+        return new int [0];
     }
 }
